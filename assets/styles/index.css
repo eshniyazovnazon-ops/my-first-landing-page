@@ -15,6 +15,17 @@ body {
 .header {
   height: 250px;
   background: #e84040; }
+  .header .show-button {
+    width: 150px;
+    height: 36px;
+    border-radius: 6px;
+    background: blue;
+    color: white;
+    border: 2px #000000 solid;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center; }
 
 .carusel {
   height: 250px;
